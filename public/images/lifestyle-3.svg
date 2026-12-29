@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="l3bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F6F3EE"/>
+      <stop offset="100%" stop-color="#E5DDD2"/>
+    </linearGradient>
+    <filter id="sh3" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12"/>
+      <feOffset dx="8" dy="12"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.14"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#l3bg)"/>
+  <!-- Sage plaster arch -->
+  <path d="M160,800 L160,290 A240,240 0 0,1 640,290 L640,800 Z" fill="#DFE6DF" opacity="0.7"/>
+  <!-- Shelf -->
+  <rect x="110" y="555" width="580" height="36" rx="4" fill="#EFE6DA" filter="url(#sh3)"/>
+  <!-- Bottles on shelf -->
+  <g filter="url(#sh3)">
+    <rect x="210" y="340" width="86" height="215" rx="14" fill="#FAF7F2" stroke="#E0D6C8"/>
+    <rect x="236" y="308" width="34" height="32" rx="4" fill="#C8A96A"/>
+    <rect x="330" y="385" width="74" height="170" rx="12" fill="#8FA893"/>
+    <rect x="352" y="356" width="30" height="29" rx="4" fill="#C8A96A"/>
+    <rect x="440" y="455" width="145" height="100" rx="14" fill="#F6E6E8" stroke="#E2CFD1"/>
+    <rect x="448" y="432" width="129" height="23" rx="6" fill="#C8A96A"/>
+  </g>
+</svg>
